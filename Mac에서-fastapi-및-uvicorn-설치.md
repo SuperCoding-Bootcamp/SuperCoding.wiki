@@ -23,15 +23,15 @@ source venv/bin/activate
 #### 터미널 앞에 `venv`가 붙으면 성공입니다.
 
 
-### 이 상태에서 fastapi 다운받아주시면 됩니다.
+#### 이 상태에서 `fastapi` 다운받아주시면 됩니다.
 ```bash
 pip3 install fastapi
 ```
 
 ## uvicorn 설치
-### uvicorn의 경우도 pip3명령어 사용해주시면 되는데, 강의와 같이 입력하시면
+#### uvicorn의 경우도 pip3명령어 사용해주시면 되는데, 강의와 같이 입력하시면
 ![스크린샷 2025-01-10 오후 4 13 22](https://github.com/user-attachments/assets/f47b9799-2c3e-41e6-b6e7-b03f04a199e9)
-### 위와 같은 에러가 발생할 수 있습니다. uvicorn[standard] 부분 ''으로 감싸주세요.
+#### 위와 같은 에러가 발생할 수 있습니다. uvicorn[standard] 부분 ''으로 감싸주세요.
 ```bash
 pip3 install 'uvicorn[standard]'
 ```
