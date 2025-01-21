@@ -5,4 +5,5 @@
 요소를 감싸고있는 div 태그에 `word-wrap: break-word;` 속성 추가하면 해결 될 겁니다!
 
 ## 참고자료
-[css word-wrap 속성](https://velog.io/@ongddree/css-줄바꿈-스타일-word-break-overflow-wrap)
+> [Code](https://github.com/SuperCoding-Bootcamp/SuperCoding/blob/main/code/css/lecture_13.css) <br />
+> [CSS word-wrap: break-word 속성 이해하기](https://velog.io/@ongddree/css-줄바꿈-스타일-word-break-overflow-wrap)
