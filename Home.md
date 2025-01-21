@@ -3,3 +3,5 @@
 [Memo-App 배포 가이드](https://github.com/SuperCoding-Bootcamp/SuperCoding/wiki/Memo%E2%80%90App-%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 [Mac에서 fastapi 및 uvicorn 설치](https://github.com/SuperCoding-Bootcamp/SuperCoding/wiki/Mac%EC%97%90%EC%84%9C-fastapi-%EB%B0%8F-uvicorn-%EC%84%A4%EC%B9%98)
+
+[[ CSS ] 실습에서 하트가 div태그를 뚫고 빠져나가요](https://github.com/SuperCoding-Bootcamp/SuperCoding/wiki/%EC%8B%A4%EC%8A%B5%EC%97%90%EC%84%9C-%ED%95%98%ED%8A%B8%EA%B0%80-div%ED%83%9C%EA%B7%B8%EB%A5%BC-%EB%9A%AB%EA%B3%A0-%EB%B9%A0%EC%A0%B8%EB%82%98%EA%B0%80%EC%9A%94!!)
