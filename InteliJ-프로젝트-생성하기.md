@@ -1,4 +1,4 @@
-## JDK 버전이 업그레이드 됨에 따라, 강의에 나오는 버전이 아닌아래의 절차대로 JDK 17 버전을 설치 해 주세요
+## JDK 버전이 업그레이드 됨에 따라, 강의에 나오는 JDK 11 버전이 아닌, 아래의 절차대로 JDK 17 버전을 설치 해 주세요.
 
 ### 1. Project Structure 설정
 #### file - Project Structure - Project 선택
