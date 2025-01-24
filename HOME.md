@@ -6,7 +6,7 @@
 - **[ Deploy ]** [Memo-App 배포 가이드](https://github.com/SuperCoding-Bootcamp/SuperCoding/wiki/Memo%E2%80%90App-%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
 ---
 ### ⚙️ Setting
-- **[python ]** [fastapi 및 uvicorn 설치](https://github.com/SuperCoding-Bootcamp/SuperCoding/wiki/Mac%EC%97%90%EC%84%9C-fastapi-%EB%B0%8F-uvicorn-%EC%84%A4%EC%B9%98)
+- **[ python ]** [fastapi 및 uvicorn 설치](https://github.com/SuperCoding-Bootcamp/SuperCoding/wiki/Mac%EC%97%90%EC%84%9C-fastapi-%EB%B0%8F-uvicorn-%EC%84%A4%EC%B9%98)
 - **[ IntelliJ ]** [JetBrains IntelliJ 사용 및 License 등록 방법](https://github.com/SuperCoding-Bootcamp/SuperCoding/wiki/JetBrains-Intellij-%EC%82%AC%EC%9A%A9-%EB%B0%8F-License-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EB%B2%95)
 - **[ IntelliJ ]** [Java 프로젝트 생성하기 (JDK 17)](https://github.com/SuperCoding-Bootcamp/SuperCoding/wiki/IntelliJ-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 ---
