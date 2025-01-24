@@ -5,7 +5,7 @@
 ![image](https://github.com/user-attachments/assets/0929f0db-928e-4c0b-bdad-f8084dff7d83)
 ---
 ![image](https://github.com/user-attachments/assets/e4854063-babd-4b3e-bc39-3ed193364b97)
-#### 2. Project Setting 설정
+### 2. Project Setting 설정
 #### File - Project Structure 선택
 ![image](https://github.com/user-attachments/assets/717f1961-0451-49c5-8868-b3576b5af92f)
 #### Build, Execution, Deployment - Compiler - Java Compiler 에서 Project bytecode version을 앞서 설정한 JDK과 일치시킴
